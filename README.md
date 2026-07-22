@@ -2,7 +2,13 @@
   Hi 👋, I'm Ramy Chu
 </h1>
 
-<h2 align="center">Contact with me</h2>
+
+<h2 align="center">
+  Contact with me or 
+  <a href="https://www.linkedin.com/in/ramy-chu](https://ramy-chu-portfolio.vercel.app/"> 
+    Check my Website
+  </a>
+</h2>
 <a href="mailto:eric90061717@gmail.com">
     <img src="https://img.shields.io/badge/-mail-red?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
