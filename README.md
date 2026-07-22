@@ -5,7 +5,7 @@
 
 <h2 align="center">
   Contact with me or 
-  <a href="https://www.linkedin.com/in/ramy-chu](https://ramy-chu-portfolio.vercel.app/"> 
+  <a href="https://ramy-chu-portfolio.vercel.app/"> 
     Check my Website
   </a>
 </h2>
