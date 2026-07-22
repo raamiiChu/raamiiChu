@@ -101,9 +101,9 @@
 -->
 
 <h2 align="center">Github Stats</h2>
-<p align="center">
+<!-- <p align="center">
   <img align="center" src="https://github-readme-stats.vercel.app/api?username=raamiichu&show_icons=true&locale=en&theme=react" />
-</p>
+</p> -->
 
 <p align="center">
   <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=raamiichu&theme=react" />
