@@ -100,11 +100,6 @@
   <img src="https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=fff&style=for-the-badge" alt="Figma Badge">
 </div>
 
-<!-- 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=raamiichu&show_icons=true&locale=en&layout=donut-vertical&theme=react" alt="raamiichu" />
-</p>
--->
 
 <h2 align="center">Github Stats</h2>
 <!-- <p align="center">
@@ -115,4 +110,8 @@
   <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=raamiichu&theme=react" />
 </p>
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=raamiichu&theme=react-dark)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=raamiichu&show_icons=true&locale=en&layout=donut-vertical&theme=react" alt="raamiichu" />
+</p>
+
+<!-- [![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=raamiichu&theme=react-dark)](https://github.com/ashutosh00710/github-readme-activity-graph) -->
